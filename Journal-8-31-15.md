@@ -1,4 +1,4 @@
-Hazing is the act of causing physical or mental harm to an individual as initiation in to a group or club, or just to hurt the other person.
+Hazing is the act of causing physical or mental harm to an individual as initiation in to a group or club.
 
 Hazing should not happen in Computer Science, but it can, and often does happen. Many people will insult other peoples capabillities in programming, and can also steal others code.
 
